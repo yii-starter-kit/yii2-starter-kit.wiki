@@ -43,7 +43,7 @@ STORAGE_URL = http://storage.yii2-starter-kit.dev
 
 В корневом каталоге приложения запустите команду создания базы данных
 
-**mysqladmin -uroot -ppassword create yii2-starter-kit**
+**mysqladmin -uroot -p[ваш пароль] create yii2-starter-kit**
 
 В консоле перейдите к каталог приложения
 
