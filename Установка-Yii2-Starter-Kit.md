@@ -52,7 +52,7 @@ BACKEND_HOST_INFO     = http://backend.yii2-starter-kit.localhost
 
 STORAGE_HOST_INFO     = http://storage.yii2-starter-kit.localhost
 
-В корневом каталоге приложения запустите команду создания базы данных
+- В корневом каталоге приложения запустите команду создания базы данных
 
 **mysqladmin -uroot -p[ваш пароль] create yii2-starter-kit**
 
@@ -64,11 +64,11 @@ STORAGE_HOST_INFO     = http://storage.yii2-starter-kit.localhost
 
 Запустите в консоле эти команды 
 
-Устанавливаем недостающие компоненты
+- Устанавливаем недостающие компоненты
 
 **composer install**
 
-Генерируем разные ключи в файле окружения
+- Генерируем разные ключи в файле окружения
 
 **php console/yii app/setup**
 
