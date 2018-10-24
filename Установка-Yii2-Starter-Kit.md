@@ -1,6 +1,6 @@
 Установка Yii2 Starter Kit
 
-Предполагается что вы работает в ОС Windows и у вас уже установлен [здесь находится OpenServer](https://ospanel.io) (а в нем и GIT)
+Предполагается что вы работает в ОС Windows и у вас уже установлен [OpenServer](https://ospanel.io) (а в нем и GIT)
 
 Перейдите в папку OpenServer\domains
 
