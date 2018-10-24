@@ -1,4 +1,4 @@
-Установка Yii2 Starter Kit
+Установка Yii2 Starter Kit на  Windows + OpenServer
 
 Предполагается что вы работает в ОС Windows и у вас уже установлен [OpenServer](https://ospanel.io) (а в нем и GIT)
 
