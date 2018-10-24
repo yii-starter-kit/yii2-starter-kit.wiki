@@ -1,6 +1,6 @@
 Установка Yii2 Starter Kit на  Windows & OpenServer
 
-Предполагается что вы работает в ОС Windows и у вас уже установлен [OpenServer](https://ospanel.io) (а в нем и GIT)
+Предполагается что вы работает в ОС Windows и у вас уже установлен [OpenServer](https://ospanel.io) (а в нем и GIT). OpenServer необходимо запускать от имени Администратора системы иначе возникают ошибки.
 
 Запустите консоль OpenServer и выполните в ней команды
 
@@ -44,13 +44,11 @@ TEST_DB_PASSWORD      = [как правило пароля здесь не ст
 
 - Установка urls приложения
 
-API_HOST_INFO         = http://api.yii2-starter-kit.localhost
+FRONTEND_URL = http://yii2-starter-kit.dev
 
-FRONTEND_HOST_INFO    = http://yii2-starter-kit.localhost
+BACKEND_URL = http://backend.yii2-starter-kit.dev
 
-BACKEND_HOST_INFO     = http://backend.yii2-starter-kit.localhost
-
-STORAGE_HOST_INFO     = http://storage.yii2-starter-kit.localhost
+STORAGE_URL = http://storage.yii2-starter-kit.dev
 
 - В корневом каталоге приложения запустите команду создания базы данных
 
