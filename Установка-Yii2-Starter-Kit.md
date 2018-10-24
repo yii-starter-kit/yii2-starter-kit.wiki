@@ -51,6 +51,8 @@ STORAGE_URL = http://storage.yii2-starter-kit.dev
 
 Запустите в консоле эти команды 
 
+**composer install**
+
 **php console/yii app/setup**
 
 **php console/yii message/migrate @common/config/messages/php.php @common/config/messages/db.php**
