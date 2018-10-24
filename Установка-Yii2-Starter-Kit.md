@@ -1,7 +1,10 @@
 Установка Yii2 Starter Kit
-Предполагается что вы работает в ОС Windows и у вас уже установлены GIT и OpenServer
 
-перейдите в папку OpenServer\domains
+Предполагается что вы работает в ОС Windows и у вас уже установлен OpenServer (а в нем и GIT)
+
+Перейдите в папку OpenServer\domains
+
+cd domains
 
 Запустите консоль OpenServer и выполните в ней команды
 
@@ -11,8 +14,9 @@
 
 **git clone https://github.com/trntv/yii2-starter-kit.git**
 
-Скопируйте файл `.env.dist` в `.env` в корневом каталоге проекта.
-Проверьте установки приложения в файле `.env` 
+Примечание: Возможно потребуется ввести маркер доступа. Вы просто должны зарегистрироваться на https://github.com и генерировать новый маркер через с помощью руководства https://github.com/blog/1509-personal-api-tokens
+
+Скопируйте файл `.env.dist` в `.env` в корневом каталоге проекта. Проверьте установки приложения в файле `.env` 
 
 - Установка режима отладки и текущего окружения
 
@@ -26,7 +30,7 @@ DB_DSN = mysql:**host=127.0.0.1**;port=3306;dbname=yii2-starter-kit
 
 DB_USERNAME = root
 
-DB_PASSWORD = password
+DB_PASSWORD = [как правило пароля здесь не ставят]
 
 
 - Установка urls приложения
@@ -40,6 +44,10 @@ STORAGE_URL = http://storage.yii2-starter-kit.dev
 В корневом каталоге приложения запустите команду создания базы данных
 
 **mysqladmin -uroot -ppassword create yii2-starter-kit**
+
+В консоле перейдите к каталог приложения
+
+**cd yii2-starter-kit**
 
 Запустите в консоле эти команды 
 
@@ -65,3 +73,6 @@ Password: manager
 
 Login: user
 Password: user
+
+Осталось в OpenServer настроить 3 домена и можно начинать работать. 
+
