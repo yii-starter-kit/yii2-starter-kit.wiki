@@ -4,7 +4,7 @@
 
 Перейдите в папку OpenServer\domains
 
-cd domains
+**cd domains**
 
 Запустите консоль OpenServer и выполните в ней команды
 
