@@ -26,12 +26,17 @@
 
 - Установка связи с базой данных
 
-DB_DSN = mysql:**host=127.0.0.1**;port=3306;dbname=yii2-starter-kit
+DB_DSN       = mysql:**host=127.0.0.1**;port=3306;dbname=yii2-starter-kit
+
+TEST_DB_DSN  = mysql:**host=127.0.0.1**;port=3306;dbname=yii2-starter-kit-test
 
 DB_USERNAME = root
 
 DB_PASSWORD = [как правило пароля здесь не ставят]
 
+TEST_DB_USERNAME      = root
+
+TEST_DB_PASSWORD      = [как правило пароля здесь не ставят]
 
 - Установка urls приложения
 
