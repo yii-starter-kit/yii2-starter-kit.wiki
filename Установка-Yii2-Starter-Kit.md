@@ -62,7 +62,11 @@ STORAGE_HOST_INFO     = http://storage.yii2-starter-kit.localhost
 
 Запустите в консоле эти команды 
 
+Устанавливаем недостающие компоненты
+
 **composer install**
+
+Генерируем разные ключи в файле окружения
 
 **php console/yii app/setup**
 
