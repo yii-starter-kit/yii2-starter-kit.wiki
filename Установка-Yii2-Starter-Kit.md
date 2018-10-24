@@ -41,8 +41,11 @@ TEST_DB_PASSWORD      = [как правило пароля здесь не ст
 - Установка urls приложения
 
 API_HOST_INFO         = http://api.yii2-starter-kit.localhost
+
 FRONTEND_HOST_INFO    = http://yii2-starter-kit.localhost
+
 BACKEND_HOST_INFO     = http://backend.yii2-starter-kit.localhost
+
 STORAGE_HOST_INFO     = http://storage.yii2-starter-kit.localhost
 
 В корневом каталоге приложения запустите команду создания базы данных
