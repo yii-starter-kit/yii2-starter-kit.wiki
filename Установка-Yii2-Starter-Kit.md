@@ -14,6 +14,10 @@
 
 **git clone https://github.com/trntv/yii2-starter-kit.git**
 
+или 
+
+**composer create-project trntv/yii2-starter-kit yii2-starter-kit**
+
 Примечание: Возможно потребуется ввести маркер доступа. Вы просто должны зарегистрироваться на https://github.com и генерировать новый маркер через с помощью руководства https://github.com/blog/1509-personal-api-tokens
 
 Скопируйте файл `.env.dist` в `.env` в корневом каталоге проекта. Проверьте установки приложения в файле `.env` 
