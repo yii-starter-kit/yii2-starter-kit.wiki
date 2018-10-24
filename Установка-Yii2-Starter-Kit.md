@@ -83,5 +83,5 @@ Password: manager
 Login: user
 Password: user
 
-Осталось в OpenServer настроить 3 домена и можно начинать работать. 
+Осталось в OpenServer настроить 4 домена и можно начинать работать. 
 
