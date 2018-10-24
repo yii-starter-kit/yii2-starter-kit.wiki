@@ -72,6 +72,8 @@ STORAGE_HOST_INFO     = http://storage.yii2-starter-kit.localhost
 
 **php console/yii app/setup**
 
+- Загружаем сообщения на разных языках
+
 **php console/yii message/migrate @common/config/messages/php.php @common/config/messages/db.php**
 
 **php console/yii message/replace-source-language @common/config/messages/php.php ru-RU**
