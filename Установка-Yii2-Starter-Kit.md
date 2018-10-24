@@ -2,11 +2,11 @@
 
 Предполагается что вы работает в ОС Windows и у вас уже установлен [OpenServer](https://ospanel.io) (а в нем и GIT)
 
+Запустите консоль OpenServer и выполните в ней команды
+
 Перейдите в папку OpenServer\domains
 
 **cd domains**
-
-Запустите консоль OpenServer и выполните в ней команды
 
 **composer self-update**
 
