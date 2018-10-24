@@ -56,6 +56,8 @@ STORAGE_HOST_INFO     = http://storage.yii2-starter-kit.localhost
 
 **mysqladmin -uroot -p[ваш пароль] create yii2-starter-kit**
 
+**mysqladmin -uroot -p[ваш пароль] create yii2-starter-kit-test**
+
 В консоле перейдите к каталог приложения
 
 **cd yii2-starter-kit**
