@@ -67,10 +67,12 @@ STORAGE_URL = http://storage.yii2-starter-kit.dev
 **php console/yii app/setup**
 
 - Устанавливаем компоненты npm
-npm install
+
+**npm install**
 
 - компилируем 
-npm run build
+
+**npm run build**
 
 
 
@@ -110,5 +112,3 @@ Login: user
 Password: user
 
 Осталось в OpenServer настроить 3 домена и можно начинать работать. 
-
-Дальше вылезает куча ошибок примерно таких 'body' => \\'Ошибка при отправке сообщения.',
