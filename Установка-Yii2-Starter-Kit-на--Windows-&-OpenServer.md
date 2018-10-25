@@ -62,9 +62,17 @@ STORAGE_URL = http://storage.yii2-starter-kit.dev
 
 **composer install**
 
-- Генерируем разные ключи в файле окружения
+- Генерируем разные ключи в файле окружения и другое
 
 **php console/yii app/setup**
+
+- Устанавливаем компоненты npm
+npm install
+
+- компилируем 
+npm run build
+
+
 
 Расширения контроллера сообщений
 
@@ -76,12 +84,12 @@ STORAGE_URL = http://storage.yii2-starter-kit.dev
 
 **php console/yii message/replace-source-language @common/config/messages/php.php ru-RU**
 
-
 Удаление Yii::t из исходного кода
 
 **php console/yii message/replace-source-language @common/config/messages/php.php**
 
-Предоставляет функции миграции для RBAC.
+
+Функции миграции для RBAC.
 
 **php console/yii rbac-migrate/create init_roles**
 
