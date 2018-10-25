@@ -4,17 +4,11 @@
 
 Запустите консоль OpenServer и выполните в ней команды
 
-Перейдите в папку OpenServer\domains
-
 **cd domains**
 
 **composer self-update**
 
 **composer global require "fxp/composer-asset-plugin"**
-
-**git clone https://github.com/trntv/yii2-starter-kit.git**
-
-или 
 
 **composer create-project trntv/yii2-starter-kit yii2-starter-kit**
 
@@ -50,19 +44,19 @@ BACKEND_URL = http://backend.yii2-starter-kit.dev
 
 STORAGE_URL = http://storage.yii2-starter-kit.dev
 
-- В корневом каталоге приложения запустите команду создания базы данных
+В консоле запустите следующие команды
+
+- создаем рабочую и тестовую базы данных
 
 **mysqladmin -uroot -p[ваш пароль] create yii2-starter-kit**
 
 **mysqladmin -uroot -p[ваш пароль] create yii2-starter-kit-test**
 
-В консоле перейдите к каталог приложения
+- переходим в каталог приложения
 
 **cd yii2-starter-kit**
 
-Запустите в консоле эти команды 
-
-- Устанавливаем недостающие компоненты
+- устанавливаем недостающие компоненты
 
 **composer install**
 
@@ -93,6 +87,6 @@ Password: manager
 Login: user
 Password: user
 
-Осталось в OpenServer настроить 4 домена и можно начинать работать. 
+Осталось в OpenServer настроить 3 домена и можно начинать работать. 
 
 Дальше вылезает куча ошибок примерно таких 'body' => \\'Ошибка при отправке сообщения.',
