@@ -70,6 +70,8 @@ STORAGE_URL = http://storage.yii2-starter-kit.dev
 
 **npm install**
 
+В файле frontend\web\css\style.less в первой строке пишем вместо  @import "_article"; строку @import "_article.less";
+
 - компилируем 
 
 **npm run build**
