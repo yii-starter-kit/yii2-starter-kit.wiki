@@ -1,6 +1,8 @@
 Установка Yii2 Starter Kit на  Windows & OpenServer
 
-Предполагается что вы работает в ОС Windows и у вас уже установлен [OpenServer](https://ospanel.io) (а в нем и GIT). OpenServer необходимо запускать от имени Администратора системы иначе возникают ошибки.
+Предполагается что вы работает в ОС Windows и у вас уже установлен [OpenServer](https://ospanel.io) (а в нем и GIT). 
+Также установлен [NPM для Windows](https://nodejs.org/en/download/)
+OpenServer необходимо запускать от имени Администратора системы иначе возникают ошибки.
 
 Запустите консоль OpenServer и выполните в ней команды
 
@@ -64,17 +66,29 @@ STORAGE_URL = http://storage.yii2-starter-kit.dev
 
 **php console/yii app/setup**
 
-- Загружаем сообщения на разных языках
+Расширения контроллера сообщений
+
+Перенос сообщений между различными источниками сообщений: 
 
 **php console/yii message/migrate @common/config/messages/php.php @common/config/messages/db.php**
 
+Замена языка исходного кода: 
+
 **php console/yii message/replace-source-language @common/config/messages/php.php ru-RU**
 
+
+Удаление Yii::t из исходного кода
+
 **php console/yii message/replace-source-language @common/config/messages/php.php**
+
+Предоставляет функции миграции для RBAC.
 
 **php console/yii rbac-migrate/create init_roles**
 
 **php console/yii rbac-migrate/up**
+
+**php console/yii rbac-migrate/down all**
+
 
 Готовые пользователи определенные в системе
 
