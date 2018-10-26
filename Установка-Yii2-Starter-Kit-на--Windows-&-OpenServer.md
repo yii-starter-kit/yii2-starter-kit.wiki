@@ -38,14 +38,6 @@ TEST_DB_USERNAME      = root
 
 TEST_DB_PASSWORD      = [как правило пароля здесь не ставят]
 
-- Установка urls приложения
-
-FRONTEND_URL = http://yii2-starter-kit.dev
-
-BACKEND_URL = http://backend.yii2-starter-kit.dev
-
-STORAGE_URL = http://storage.yii2-starter-kit.dev
-
 В консоле запустите следующие команды
 
 - создаем рабочую и тестовую базы данных
