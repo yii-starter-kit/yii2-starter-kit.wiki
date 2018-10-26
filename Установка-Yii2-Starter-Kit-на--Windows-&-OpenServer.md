@@ -114,3 +114,14 @@ Login: user
 Password: user
 
 Осталось в OpenServer настроить 3 домена и можно начинать работать. 
+
+в файле backend\modules\system\controllers\CacheController.php исправить 
+'''
+'body' => \'Кеш был успешно сброшен',
+'''
+
+на
+
+'''
+'body' => 'Кеш был успешно сброшен',
+'''
