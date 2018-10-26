@@ -120,7 +120,7 @@ Password: user
 
 в файле backend\modules\system\controllers\CacheController.php исправить 
 
-'body' => \'Кеш был успешно сброшен',
+'body' => \\'Кеш был успешно сброшен',
 
 на
 
