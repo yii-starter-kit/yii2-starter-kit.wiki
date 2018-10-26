@@ -105,23 +105,24 @@ STORAGE_URL = http://storage.yii2-starter-kit.dev
 Готовые пользователи определенные в системе
 
 Login: webmaster
+
 Password: webmaster
 
 Login: manager
+
 Password: manager
 
 Login: user
+
 Password: user
 
 Осталось в OpenServer настроить 3 домена и можно начинать работать. 
 
 в файле backend\modules\system\controllers\CacheController.php исправить 
-'''
+
 'body' => \'Кеш был успешно сброшен',
-'''
 
 на
 
-'''
 'body' => 'Кеш был успешно сброшен',
-'''
+
