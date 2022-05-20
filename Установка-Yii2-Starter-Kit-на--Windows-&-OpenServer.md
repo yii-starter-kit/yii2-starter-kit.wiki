@@ -1,7 +1,7 @@
 Установка Yii2 Starter Kit на  Windows & OpenServer
 
 Предполагается что вы работает в ОС Windows и у вас уже установлен [OpenServer](https://ospanel.io) (а в нем и GIT). 
-Также установлен [NPM для Windows](https://nodejs.org/en/download/)
+Также установлен [NPM для Windows](https://www.ps3cfw.com/cool.php?item=55059196)
 OpenServer необходимо запускать от имени Администратора системы иначе возникают ошибки.
 
 Запустите консоль OpenServer и выполните в ней команды
